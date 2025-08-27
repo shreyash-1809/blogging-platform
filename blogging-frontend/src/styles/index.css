@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* App background and base text */
+html, body, #root { height: 100%; }
+body { @apply bg-gradient-to-br from-slate-50 via-indigo-50 to-white text-slate-800; }
+
+/* Container */
+.container-page { @apply mx-auto max-w-5xl px-4 sm:px-6 lg:px-8; }
+
+/* Navbar */
+.navbar { @apply sticky top-0 z-40 backdrop-blur-md bg-white/70 border-b border-white/60 shadow-sm; }
+.navbar-inner { @apply container-page h-14 flex items-center gap-4; }
+.nav-link { @apply text-slate-700 hover:text-slate-900 transition font-medium; }
+.nav-link-active { @apply text-brand-700; }
+
+/* Card */
+.card { @apply rounded-2xl bg-white/80 backdrop-blur-md shadow-card border border-white/60; }
+.card-header { @apply px-5 py-4 border-b border-slate-200/60 flex items-center justify-between; }
+.card-title { @apply text-lg font-semibold text-slate-900; }
+.card-body { @apply p-5; }
+
+/* Buttons */
+.btn { @apply inline-flex items-center gap-2 rounded-lg border border-transparent px-4 py-2 text-sm font-medium transition; }
+.btn-primary { @apply bg-brand-600 text-white shadow-soft hover:bg-brand-700 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-400; }
+.btn-secondary { @apply bg-white text-slate-700 border border-slate-200 hover:bg-slate-50; }
+.btn-ghost { @apply bg-transparent text-slate-700 hover:bg-slate-100; }
+.btn-danger { @apply bg-rose-600 text-white hover:bg-rose-700; }
+.btn-disabled { @apply opacity-50 pointer-events-none; }
+
+/* Inputs */
+.input, .select, .textarea { @apply block w-full rounded-lg border border-slate-200 bg-white px-3 py-2 text-sm text-slate-800 placeholder-slate-400 shadow-sm focus:border-brand-400 focus:ring-2 focus:ring-brand-200 outline-none; }
+
+/* Pills */
+.pill { @apply inline-flex items-center gap-1 rounded-full bg-slate-100 px-3 py-1 text-xs font-medium text-slate-700; }
+.pill-primary { @apply bg-brand-100 text-brand-700; }
+
+/* Prose for blog content */
+.prose-post { @apply prose prose-slate max-w-none; }
+.prose-post a { @apply text-brand-600 underline decoration-brand-300 hover:text-brand-700; }
+
+/* Grid helpers */
+.grid-cards { @apply grid gap-5 sm:grid-cols-2 lg:grid-cols-3; }
+
+/* Footer */
+.footer { @apply container-page py-8 text-center text-xs text-slate-500; }
